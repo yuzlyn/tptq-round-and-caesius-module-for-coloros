@@ -1,0 +1,24 @@
+# Build output
+build/
+*.zip
+
+# Development scripts
+rename_fonts.py
+pack_module.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+
+# Font source files (if any in root)
+*.ttf
+*.otf
